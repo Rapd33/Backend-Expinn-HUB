@@ -1,0 +1,55 @@
+# VS Code
+.vscode/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# Package Manager
+*.suo
+*.user
+*.userosf
+*.sln.docstates
+
+# Rider
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+*.opensdf
+*.sdf
+*.cache
+*.bak
+*.log
+*.docstates
+*.vssscc
+*.buildscc
+*.kqs
+
+# Misc
+[Tt]humbs.db
+*.db
+
+# Project files
+*.csproj
+*.fsproj
+*.vbproj
+*.sqlproj
+
+# Nuget
+.nuget/
+packages/
+
+# Azure Stream Analytics
+ASAProjInfo.json
+
+# Local Storage
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+appsettings.Development.json
